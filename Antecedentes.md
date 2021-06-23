@@ -17,5 +17,7 @@ Por medio de esta función, llamada cada vez que el meteorita colisiona, se gene
 ## Función para realizar el movimiento de cada meteorito
 ![](https://github.com/CretixHD/Proyecto-2-Taller-Progra/blob/main/wiki%20images/Meteoritos_Movimiento.png)
 Por medio de las coordenadas generadas previamente, se comprueba la posición de el meteorito dentro de la pantalla, cada vez que este supera las coordenadas de los bordes, se hace un cambio en su bandera de dirección y se activa la función contraria por medio de un "else:" Esto sucede tanto para el eje "x" como para el eje "y". Cada vez que se realiza un cambio de dirección, se detecta como colisión y la función de sonido para cada meteorito es invocada.
-
+### Función de los sonidos
+![](https://github.com/CretixHD/Proyecto-2-Taller-Progra/blob/main/wiki%20images/Sonidos.png)
+Se comprueba si el meteorito está cerca de algún borde y si lo está se produce el sonido respectivo por medio de la biblioteca "Pygame" y su "mixer"
 
