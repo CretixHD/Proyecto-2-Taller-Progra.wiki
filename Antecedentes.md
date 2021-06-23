@@ -1,5 +1,9 @@
 # Antecedentes
+## Asignación de las teclas
+
+Por medio de la función ".bind" se asignan las flechas del teclado a cuatro funciones para cada movimiento en los ejes (x, y)
 ## Movimiento del jugador ejemplo arriba:
 ![](https://github.com/CretixHD/Proyecto-2-Taller-Progra/blob/main/wiki%20images/Movimiento%20Nave%20Arriba.png)
+Por medio de la flecha hacia arriba, se incia esta función. Se configuran las variables de las coordenadas de la nave cada vez que se mueve. Se pregunta si la nave sigue dentro de la pantalla y se realiza el movimiento. Luego, se pregunta si la nave aún tiene vida, en caso de no tener se regresa al menú principal, si aún tiene vida, se comprueba si esta colisiona con alguno de los meteoritos presentes en la pantalla por medio de una comparación entre las coordenadas de la nave y las de los meteoritos. Caundo colisionan, se destruyen los meteoritos y la nave pierde una vida.
 
 
