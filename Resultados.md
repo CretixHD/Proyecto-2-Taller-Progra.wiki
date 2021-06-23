@@ -17,6 +17,11 @@ Para el nivel dos, se generan cuatro meteoritos, el jugador cuenta con tres vida
 
 Para el nivel tres, se generan cinco meteoritos, el jugador cuenta con tres vidas, la puntuación avanza cinco puntos con respecto al tiempo. La nave y los meteoritos se mueven y en caso de colisionar una vida se resta y el meteorito desaparece.
 
+## Winners
+![](https://github.com/CretixHD/Proyecto-2-Taller-Progra/blob/main/wiki%20images/Winners.png)
+
+Al finalizar el nivel tres, se accede a la pantalla de puntajes. Se genera un texto con el puntaje y el nombre y es mostrado como una lista en esta pantalla. Esta luego se puede acceder desde el menú.
+
 
 
 
