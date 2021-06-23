@@ -11,5 +11,8 @@ Por medio de la flecha hacia arriba, se incia esta función. Se configuran las v
 ## Banderas para registrar la existencia de los meteoritos y las direcciones de sus movimientos
 ![](https://github.com/CretixHD/Proyecto-2-Taller-Progra/blob/main/wiki%20images/Banderas_Meteoritos.png)
 Por medio de cuatro banderas se comprueban el estado de las mismas para habilitar el movimiento de cada meteorito. También se define una bandera para conocer si la nave previamente había colisionado con un meteorito.
+![](https://github.com/CretixHD/Proyecto-2-Taller-Progra/blob/main/wiki%20images/Generación%20de%20coords.png)
+Por medio de esta función, llamada cada vez que el meteorita colisiona, se generan las coordenadas aleatorias para el movimiento progresivo de cada meteorito. En ellas se ahce uso de la biblioteca random
+
 
 
